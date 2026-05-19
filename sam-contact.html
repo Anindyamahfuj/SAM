@@ -1,0 +1,104 @@
+<!-- sam-contact.html - Contact Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAM Company | Contact Us</title>
+  <link rel="stylesheet" href="sam-style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">SAM<span>Company</span></div>
+      <ul class="nav-links">
+        <li><a href="sam-index.html">Home</a></li>
+        <li><a href="sam-business.html">Business</a></li>
+        <li><a href="sam-contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="sam-business.html" class="btn-luxury">Explore Ventures →</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header-luxury">
+    <h1>Let's Connect</h1>
+    <p>Reach out to the leadership team</p>
+  </section>
+
+  <section class="contact-luxury container">
+    <div class="contact-info-grid">
+      <div class="contact-card-premium">
+        <i class="fas fa-map-pin"></i>
+        <h3>Head Office</h3>
+        <p>SAM Tower, Gulshan Avenue<br>Dhaka 1212, Bangladesh</p>
+      </div>
+      <div class="contact-card-premium">
+        <i class="fas fa-phone-alt"></i>
+        <h3>Call Us</h3>
+        <p>+880 1234 567890<br>+880 1987 654321</p>
+      </div>
+      <div class="contact-card-premium">
+        <i class="fas fa-envelope"></i>
+        <h3>Email Us</h3>
+        <p>info@samcompany.com<br>ceo@samcompany.com</p>
+      </div>
+      <div class="contact-card-premium">
+        <i class="fas fa-clock"></i>
+        <h3>Business Hours</h3>
+        <p>Sunday - Thursday: 9AM - 6PM<br>Friday - Saturday: Closed</p>
+      </div>
+    </div>
+
+    <div class="contact-form-premium">
+      <h3>Send us a message</h3>
+      <form id="samContactForm">
+        <div class="form-row">
+          <input type="text" id="samName" placeholder="Your full name" required>
+          <input type="email" id="samEmail" placeholder="Email address" required>
+        </div>
+        <input type="text" id="samSubject" placeholder="Subject">
+        <textarea id="samMessage" rows="5" placeholder="Tell us about your inquiry..."></textarea>
+        <button type="submit" class="btn-primary">Send Message →</button>
+      </form>
+      <div id="samContactFeedback"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>SAM Company</h4>
+        <p>Premium ventures across Bangladesh.</p>
+        <div class="socials">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-linkedin"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <a href="sam-index.html">Home</a>
+        <a href="sam-business.html">Business</a>
+        <a href="sam-contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Our Ventures</h4>
+        <a href="#">Niribili Travels</a>
+        <a href="#">HydroSmart BD</a>
+        <a href="#">SAM Properties</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <p>+880 1234 567890</p>
+        <p>info@samcompany.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 SAM Company — Excellence in Every Venture</div>
+  </footer>
+  <script src="sam-script.js"></script>
+</body>
+</html>

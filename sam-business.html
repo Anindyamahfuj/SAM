@@ -1,0 +1,78 @@
+<!-- sam-business.html - Business & Ventures Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAM Company | Our Business Ventures</title>
+  <link rel="stylesheet" href="sam-style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">SAM<span>Company</span></div>
+      <ul class="nav-links">
+        <li><a href="sam-index.html">Home</a></li>
+        <li><a href="sam-business.html" class="active">Business</a></li>
+        <li><a href="sam-contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="sam-business.html" class="btn-luxury">Explore Ventures →</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header-luxury">
+    <h1>Our Business Universe</h1>
+    <p>Discover the ventures under SAM Company</p>
+  </section>
+
+  <section class="search-premium container">
+    <div class="search-wrapper">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" id="samBusinessSearch" placeholder="Search by business name, industry, or keyword..." class="search-input">
+      <button id="samBusinessSearchBtn" class="search-btn"><i class="fas fa-arrow-right"></i></button>
+    </div>
+    <div id="samBusinessStats" class="search-stats"></div>
+  </section>
+
+  <section class="business-grid container" id="businessGrid">
+    <!-- Ventures will be injected via JavaScript -->
+  </section>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>SAM Company</h4>
+        <p>Premium ventures across Bangladesh.</p>
+        <div class="socials">
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-linkedin"></i>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <a href="sam-index.html">Home</a>
+        <a href="sam-business.html">Business</a>
+        <a href="sam-contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Our Ventures</h4>
+        <a href="#">Niribili Travels</a>
+        <a href="#">HydroSmart BD</a>
+        <a href="#">SAM Properties</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <p>+880 1234 567890</p>
+        <p>info@samcompany.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 SAM Company — Excellence in Every Venture</div>
+  </footer>
+  <script src="sam-script.js"></script>
+</body>
+</html>
