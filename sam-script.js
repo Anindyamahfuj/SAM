@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function() {
       name: "Niribili Travels",
       industry: "Tourism & Hospitality",
       description: "Luxury tourism experiences across Bangladesh. From the mangrove forests of Sundarbans to the world's longest sea beach in Cox's Bazar. Premium guided tours, eco-resorts, and cultural expeditions.",
-      website: "https://niribilisam.vercel.app",
+      website: "https://niribillisam.vercel.app",
       image: "https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=612x612&w=0&k=20&c=A63koPKaCyIwQWOTFBRWXj_PwCrR4cEoOw2S9Q7yVl8=",
       founded: "2020",
       status: "Active"
