@@ -57,6 +57,19 @@ body {
   -webkit-background-clip: unset;
 }
 
+/* Logo image styling */
+.site-logo {
+  max-height: 60px;      /* adjust to fit your navbar */
+  width: auto;
+  display: block;
+}
+
+/* If you want the logo to be clickable (link to home) */
+.logo a {
+  display: inline-block;
+}
+
+
 .nav-links {
   display: flex;
   gap: 48px;
