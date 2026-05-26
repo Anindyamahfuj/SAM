@@ -25,10 +25,10 @@ document.addEventListener('DOMContentLoaded', function() {
       name: "SAM Properties",
       industry: "Real Estate",
       description: "Premium real estate developments creating luxury living spaces, commercial hubs, and sustainable communities across Dhaka and Chittagong.",
-      website: "#",
+      website: "https://realestatesam.vercel.app",
       image: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop",
       founded: "2022",
-      status: "Coming Soon"
+      status: "Active"
     }
   ];
 
