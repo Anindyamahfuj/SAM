@@ -29,7 +29,16 @@ document.addEventListener('DOMContentLoaded', function() {
       image: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop",
       founded: "2022",
       status: "Active"
-    }
+    },
+     {
+      name: "Study Hub",
+      industry: "Educational Service",
+      description: "Your all-in-one learning hub for smarter studying. Explore curriculum-based resources, practise with tailored questions, get AI-powered feedback, and build stronger understanding across subjects with StudyHub.",
+      website: "https://eduhub-study.vercel.app",
+      image: "https://kommodo.ai/i/r4qxtGyWbtwRbwr2kYg0",
+      founded: "2026",
+      status: "Active"
+    },
   ];
 
   // ========== RENDER BUSINESS GRID ==========
