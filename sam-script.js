@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', function() {
       industry: "Educational Service",
       description: "Your all-in-one learning hub for smarter studying. Explore curriculum-based resources, practise with tailored questions, get AI-powered feedback, and build stronger understanding across subjects with StudyHub.",
       website: "https://eduhub-study.vercel.app",
-      image: "https://kommodo.ai/i/r4qxtGyWbtwRbwr2kYg0",
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUDCKO2E2Ejm3XqMo6-Mdnj01VaFUuzJzxCtCNZI0__A&s=10",
       founded: "2026",
       status: "Active"
     },
