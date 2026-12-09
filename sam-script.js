@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', function() {
   industry: "Sports Technology & Live Sports Information",
   description: "Your all-in-one sports hub for live football and cricket scores. Follow your favourite teams and players, explore fixtures and results, track competition rankings, compare team performances, and access real-time match statistics and head-to-head records with SportPulse.",
   website: "https://sportpulse-yb4b.zai-ai.site/",
-  image: "https://sportpulse-yb4b.zai-ai.site/",
+  image: "https://play-lh.googleusercontent.com/itYKpsIoqC411Xx1GX9tSJW5uK7kXKxr2ZRmoNQY5UD2IGvMQYC7ryVvbCr3tbifn_dw7zDvnL4hIm17I1bC=w526-h296-rw",
   founded: "2026",
   status: "Active"
     },
