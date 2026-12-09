@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', function() {
       description: "Luxury tourism experiences across Bangladesh. From the mangrove forests of Sundarbans to the world's longest sea beach in Cox's Bazar. Premium guided tours, eco-resorts, and cultural expeditions.",
       website: "https://niribillisam.vercel.app",
       image: "https://media.istockphoto.com/id/517188688/photo/mountain-landscape.jpg?s=612x612&w=0&k=20&c=A63koPKaCyIwQWOTFBRWXj_PwCrR4cEoOw2S9Q7yVl8=",
-      founded: "2020",
+      founded: "2026",
       status: "Active"
     },
     {
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function() {
       description: "Smart water Bottle company .",
       website: "https://hydrosmartbd.vercel.app",
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-eTtVriejH7YD3zUX-GrZ3sA9x6y_Z30eFg&s",
-      founded: "2018",
+      founded: "2026",
       status: "Active"
     },
     {
@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function() {
       description: "Premium real estate developments creating luxury living spaces, commercial hubs, and sustainable communities across Dhaka and Chittagong.",
       website: "https://realestatesam.vercel.app",
       image: "https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop",
-      founded: "2022",
+      founded: "2026",
       status: "Active"
     },
      {
