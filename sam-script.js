@@ -39,6 +39,17 @@ document.addEventListener('DOMContentLoaded', function() {
       founded: "2026",
       status: "Active"
     },
+    {
+  name: "SportPulse",
+  industry: "Sports Technology & Live Sports Information",
+  description: "Your all-in-one sports hub for live football and cricket scores. Follow your favourite teams and players, explore fixtures and results, track competition rankings, compare team performances, and access real-time match statistics and head-to-head records with SportPulse.",
+  website: "https://sportpulse-yb4b.zai-ai.site/",
+  image: "https://sportpulse-yb4b.zai-ai.site/",
+  founded: "2026",
+  status: "Active"
+    },
+
+    
   ];
 
   // ========== RENDER BUSINESS GRID ==========
