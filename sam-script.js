@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', function() {
       status: "Active"
     },
      {
-      name: "Study Hub",
+      name: "Study Hub(Halfly Owned)",
       industry: "Educational Service",
       description: "Your all-in-one learning hub for smarter studying. Explore curriculum-based resources, practise with tailored questions, get AI-powered feedback, and build stronger understanding across subjects with StudyHub.",
       website: "https://eduhub-study.vercel.app",
